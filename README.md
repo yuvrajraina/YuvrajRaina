@@ -113,13 +113,6 @@ A developer tool to debug deployment issues.
 
 ## 📊 GitHub Activity
 
-<div align="center">
-
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=YuvrajRaina&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B35&icon_color=DD2476&text_color=FFFFFF" />
-
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YuvrajRaina&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B35&text_color=FFFFFF" />
-
-</div>
 
 <div align="center">
 
